@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pribam サポート</title>
+  <meta name="description" content="Pribam(プリバム)のサポートページ。プリクラや写真をノートに貼り、プロフ帳を作ってAirDropで交換できるアプリの使い方やお問い合わせはこちら。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg:             #0A0A0A;
+      --bg-subtle:      #111111;
+      --bg-card:        #141414;
+      --white:          #ffffff;
+      --text-primary:   #ffffff;
+      --text-secondary: #888888;
+      --text-muted:     #555555;
+      --accent:         #4DB8C8;
+      --accent-dim:     rgba(77, 184, 200, 0.15);
+      --border:         rgba(255, 255, 255, 0.08);
+      --font-main:      'Poppins', sans-serif;
+      --radius:         4px;
+      --transition:     0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-main);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--accent);
+    }
+
+    a:hover {
+      opacity: 0.8;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ---- Nav ---- */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 28px 0;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav__logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .nav__logo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .nav__link {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .nav__link:hover {
+      color: var(--accent);
+    }
+
+    /* ---- Main ---- */
+    .main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 140px 40px 100px;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+      margin-bottom: 72px;
+    }
+
+    .hero__badge {
+      display: inline-block;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 2px;
+      padding: 4px 10px;
+      margin-bottom: 20px;
+    }
+
+    .hero__title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero__title span {
+      color: var(--accent);
+    }
+
+    .hero__sub {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    /* ---- Section ---- */
+    .section {
+      margin-bottom: 64px;
+    }
+
+    .section__label {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .section__title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+    }
+
+    /* ---- Steps ---- */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .step {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .step__num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--accent-dim);
+      border: 1px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    .step__body {
+      flex: 1;
+    }
+
+    .step__heading {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .step__text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    /* ---- Contact / Policy Card ---- */
+    .contact-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+
+    .contact-box__label {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .contact-box__email {
+      font-size: 1rem;
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    .contact-box__note {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      line-height: 1.7;
+    }
+
+    .policy-link-box {
+      margin-top: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .policy-link-box__text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .policy-link-box__link {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    /* ---- Divider ---- */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin-bottom: 64px;
+    }
+
+    /* ---- Footer ---- */
+    .footer {
+      text-align: center;
+      padding: 40px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    .footer a {
+      color: var(--text-muted);
+    }
+
+    .footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 600px) {
+      .nav__inner {
+        padding: 0 24px;
+      }
+
+      .main {
+        padding: 120px 24px 80px;
+      }
+
+      .step {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .policy-link-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo">
+        <span class="nav__logo-dot"></span>
+        TRIM engineerings
+      </a>
+      <a href="privacy-pribam.html" class="nav__link">プライバシーポリシー</a>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Hero -->
+    <div class="hero">
+      <span class="hero__badge">App Support</span>
+      <h1 class="hero__title"><span>Pribam</span> サポート</h1>
+      <p class="hero__sub">
+        Pribam(プリバム)は、プリクラや写真をノートに貼り、プロフ帳を作ってAirDropで交換できるアプリです。
+      </p>
+    </div>
+
+    <!-- How to use -->
+    <section class="section">
+      <p class="section__label">How to use</p>
+      <h2 class="section__title">使い方</h2>
+      <div class="steps">
+
+        <div class="step">
+          <div class="step__num">1</div>
+          <div class="step__body">
+            <p class="step__heading">ノートに写真を貼る</p>
+            <p class="step__text">
+              アルバム画面右下の「＋」ボタンから写真を選び、ノートの上に自由に配置できます。
+              指で移動、2本指で拡大縮小・回転ができ、位置や傾きは自動で端末内に保存されます。
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__num">2</div>
+          <div class="step__body">
+            <p class="step__heading">自分のプロフ帳を作る</p>
+            <p class="step__text">
+              下部タブのプロフィール画面から、ニックネームや好きなもの・メッセージなどを入力できます。
+              入力内容はすべて端末内に保存されます。
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__num">3</div>
+          <div class="step__body">
+            <p class="step__heading">AirDropで交換する</p>
+            <p class="step__text">
+              「AirDropでプロフ帳を送る」から、一緒に送りたい写真を自分で選んで（最大10枚・プロフ帳のみも可）
+              .pribam ファイルとして相手の端末へ送ることができます。
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__num">4</div>
+          <div class="step__body">
+            <p class="step__heading">交換した人を見返す</p>
+            <p class="step__text">
+              受け取った .pribam ファイルを Pribam で開くと自動で保存され、交換日も記録されます。
+              「交換した人」タブからいつでも相手のプロフ帳と写真を見返せます。
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Contact -->
+    <section class="section">
+      <p class="section__label">Contact</p>
+      <h2 class="section__title">お問い合わせ</h2>
+      <div class="contact-box">
+        <p class="contact-box__label">メールアドレス</p>
+        <p class="contact-box__email">
+          <a href="mailto:crosstalk9011@yahoo.co.jp">crosstalk9011@yahoo.co.jp</a>
+        </p>
+        <p class="contact-box__note">
+          アプリに関するご質問・ご不明点・不具合のご報告は上記メールアドレスまでお送りください。<br>
+          通常 2〜3 営業日以内にご返信いたします。
+        </p>
+      </div>
+
+      <div class="policy-link-box">
+        <p class="policy-link-box__text">データの取り扱い・プライバシーについてはこちらをご確認ください。</p>
+        <a href="privacy-pribam.html" class="policy-link-box__link">プライバシーポリシー &rarr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 NAO / TRIM engineerings &nbsp;|&nbsp; <a href="privacy-pribam.html">プライバシーポリシー</a> &nbsp;|&nbsp; <a href="/">trim-engineerings.com</a></p>
+  </footer>
+
+</body>
+</html>
