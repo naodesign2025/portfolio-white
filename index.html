@@ -78,9 +78,9 @@
         </div>
         <div class="profile__body">
           <h3 class="profile__name">NAO</h3>
-          <p class="profile__role">Web Engineer / Designer</p>
+          <p class="profile__role">Designer / Musician</p>
           <p class="profile__bio">
-        アーティスト(シンガーソングライター)・作曲家・そしてグラフィックデザイナーとして20年以上のキャリアを持つクリエイター。音楽制作で培った感性とデザインスキルを活かし、美しく機能的なWebサイト・アプリを制作しており、セキュリティを意識したWeb開発を提供します。音楽業界に特化したHP・Webアプリ開発を得意とし、アーティストのLP制作からライブ予約管理システムまで対応します。JavaScript(Node.js)を軸に学習を進めており、今後はセキュリティ分野にも領域を広げていきます。
+        デザイナー・音楽家。デザイン歴20年以上、作曲・編曲は1,000曲以上。現在はAIを活用してアプリやWebを開発し、自作iPhoneアプリ「Pribam」をApp Storeで公開中。
           </p>
           <ul class="profile__meta">
             <li><span>Base</span>Osaka, Japan</li>
@@ -108,6 +108,7 @@
             <li>HTML / CSS / JavaScript</li>
             <li>React / Next.js</li>
             <li>レスポンシブデザイン</li>
+            <li>SwiftUI（iPhoneアプリ）</li>
             <li>Swiperアニメーション</li>
           </ul>
         </div>
@@ -160,6 +161,23 @@
 
         <article class="work-card">
           <div class="work-card__thumb">
+            <img src="images/pribam.png" alt="Pribam" onerror="this.style.display='none'">
+            <div class="work-card__overlay">
+              <a href="https://apps.apple.com/jp/app/pribam/id6850941529" target="_blank" rel="noopener noreferrer" class="work-card__link">App Store →</a>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="work-card__tag">iOS App</span>
+              <span class="work-card__tag work-card__tag--appstore">App Store 公開中</span>
+            </div>
+            <h3 class="work-card__title">Pribam（プリバム）</h3>
+            <p class="work-card__desc">プリクラや写真をノートに貼ってプロフ帳を作り、会った相手と交換できるiPhoneアプリ。SwiftUI / SwiftData</p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__thumb">
             <img src="images/fanform.png" alt="fanform" onerror="this.style.display='none'">
             <div class="work-card__thumb-placeholder">fanform</div>
             <div class="work-card__overlay">
@@ -175,21 +193,6 @@
 
         <article class="work-card">
           <div class="work-card__thumb">
-            <img src="images/kakeibo.png" alt="kakeibo" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">kakeibo</div>
-            <div class="work-card__overlay">
-              <a href="#" class="work-card__link">View →</a>
-            </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">kakeibo</h3>
-            <p class="work-card__desc">React / Node.js / SQLite</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__thumb">
             <img src="images/kakeibo-app.png" alt="kakeibo-app" onerror="this.style.display='none'">
             <div class="work-card__thumb-placeholder">kakeibo-app</div>
             <div class="work-card__overlay">
@@ -200,21 +203,6 @@
             <span class="work-card__tag">Web App</span>
             <h3 class="work-card__title">kakeibo-app</h3>
             <p class="work-card__desc">Claude API・JWT認証・Supabaseを使用した家計簿Webアプリ。Node.js / Express / Supabase / Render</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/login.png" alt="Login Form" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">Login Form</div>
-            <div class="work-card__overlay">
-              <a href="#" class="work-card__link">View →</a>
-            </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">Login Form</h3>
-            <p class="work-card__desc">Node.js / Express / bcrypt</p>
           </div>
         </article>
 
