@@ -157,148 +157,225 @@
         <span class="section__num">03</span>
         <h2 class="section__title">Works</h2>
       </div>
-      <div class="works__grid works__grid--2col">
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/pribam.png" alt="Pribam" onerror="this.style.display='none'">
-            <div class="work-card__overlay">
-              <a href="https://apps.apple.com/jp/app/pribam/id6850941529" target="_blank" rel="noopener noreferrer" class="work-card__link">App Store →</a>
-            </div>
+      <!-- Featured Work: Pribam -->
+      <article class="work-card work-featured">
+        <a href="https://apps.apple.com/jp/app/pribam/id6850941529" target="_blank" rel="noopener noreferrer" class="work-featured__visual" aria-label="Pribam（プリバム）をApp Storeで見る">
+          <img src="images/pribam.png" alt="Pribam" onerror="this.style.display='none'">
+        </a>
+        <div class="work-featured__body">
+          <div class="work-featured__eyebrow">
+            <span class="work-featured__label">代表作</span>
+            <span class="work-featured__meta">iOS App / App Store 公開中</span>
           </div>
-          <div class="work-card__body">
-            <div class="work-card__tags">
-              <span class="work-card__tag">iOS App</span>
-              <span class="work-card__tag work-card__tag--appstore">App Store 公開中</span>
-            </div>
-            <h3 class="work-card__title">Pribam（プリバム）</h3>
-            <p class="work-card__desc">プリクラや写真をノートに貼ってプロフ帳を作り、会った相手と交換できるiPhoneアプリ。SwiftUI / SwiftData</p>
+          <h3 class="work-featured__title">Pribam（プリバム）</h3>
+          <p class="work-featured__desc">
+            プリクラや写真をノートに貼って、自分だけのプロフ帳を作れるiPhoneアプリです。会った相手とプロフ帳を交換して残すことができます。
+          </p>
+          <div class="work-featured__actions">
+            <a href="https://apps.apple.com/jp/app/pribam/id6850941529" target="_blank" rel="noopener noreferrer" class="work-featured__cta">
+              App Store で見る <span aria-hidden="true">→</span>
+            </a>
           </div>
-        </article>
+          <p class="work-tech">
+            <span class="work-tech__label">使用技術</span>
+            <span class="work-tech__items">SwiftUI / SwiftData</span>
+          </p>
+        </div>
+      </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/fanform.png" alt="fanform" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">fanform</div>
-            <div class="work-card__overlay">
-              <a href="https://fanform-1.onrender.com" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
-            </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">fanform</h3>
-            <p class="work-card__desc">React / Node.js / Supabase</p>
-          </div>
-        </article>
+      <!-- Other Works -->
+      <div class="works-other">
+        <div class="works-other__header">
+          <h3 class="works-other__heading">その他の作品</h3>
+        </div>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/kakeibo-app.png" alt="kakeibo-app" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">kakeibo-app</div>
-            <div class="work-card__overlay">
-              <a href="https://kakeibo-app-l8r6.onrender.com" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
-            </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">kakeibo-app</h3>
-            <p class="work-card__desc">Claude API・JWT認証・Supabaseを使用した家計簿Webアプリ。Node.js / Express / Supabase / Render</p>
-          </div>
-        </article>
+        <div class="works__grid">
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/kazukiform.png" alt="ライブ予約フォーム" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">ライブ予約フォーム</div>
-            <div class="work-card__overlay">
-              <a href="https://kazukiform.onrender.com" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
+          <article class="work-card work-item">
+            <!-- App Store URL に差し替えてください -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="PDiOSをApp Storeで見る">
+              <img src="images/pdios.png" alt="PDiOS" class="work-item__img--top" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">PDiOS</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">iOS App</span>
+                <span class="work-item__status">App Store 公開済</span>
+              </div>
+              <h4 class="work-item__title">PDiOS</h4>
+              <p class="work-item__desc">
+                腹膜透析（PD）の日々の除水量を記録・管理できるiPhoneアプリ。Web版で蓄積した430件超の実データをもとに設計し、20年以上のブランクを経てのコーディング復帰後、初めてApp Store審査を通過・公開した作品です。
+              </p>
+              <div class="work-item__actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="work-item__link">App Store <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">SwiftUI / Supabase（Web版と共有）</span>
+              </p>
             </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">ライブ予約フォーム</h3>
-            <p class="work-card__desc">アーティスト向けライブ予約管理Webアプリ。Node.js・Express・SQLiteで構築。</p>
-          </div>
-        </article>
+          </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/pd-app.png" alt="PD除水量記録アプリ" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">PD除水量記録アプリ</div>
-            <div class="work-card__overlay">
+          <article class="work-card work-item">
+            <a href="https://the-farm-app.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="The FARMを見る">
+              <img src="images/the-farm.png" alt="The FARM" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">The FARM</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">ECサイト</span>
+              </div>
+              <h4 class="work-item__title">The FARM</h4>
+              <p class="work-item__desc">
+                農園の野菜やお米を届けるネットマルシェ。お客さま向けの商品一覧と、生産者がスマホから商品を登録できる管理画面を制作しました。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://the-farm-app.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__link">サイトを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">Node.js / Express / Supabase / Render</span>
+              </p>
             </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">PD除水量記録アプリ</h3>
-            <p class="work-card__desc">自身の腹膜透析の排液量を記録・管理するWebアプリ。写真付きで記録でき、日別集計・全期間平均を自動表示。自分自身が毎日使用中。Node.js / Express / Supabase / Render</p>
-          </div>
-        </article>
+          </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/pdios.png" alt="PDiOS" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">PDiOS</div>
-            <div class="work-card__overlay">
-              <!-- App Store URL に差し替えてください -->
-              <a href="#" class="work-card__link" target="_blank" rel="noopener noreferrer">App Store →</a>
+          <article class="work-card work-item">
+            <div class="work-item__thumb work-item__thumb--static">
+              <img src="images/pd-app.png" alt="PD除水量記録アプリ" class="work-item__img--top" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">PD除水量記録アプリ</div>
             </div>
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__tags">
-              <span class="work-card__tag">iOS App</span>
-              <span class="work-card__tag work-card__tag--appstore">App Store 公開済</span>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web App</span>
+              </div>
+              <h4 class="work-item__title">PD除水量記録アプリ</h4>
+              <p class="work-item__desc">
+                自身の腹膜透析の排液量を記録・管理するWebアプリ。写真付きで記録でき、日別集計や全期間平均を自動で表示します。自分自身が毎日使用中です。
+              </p>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">Node.js / Express / Supabase / Render</span>
+              </p>
             </div>
-            <h3 class="work-card__title">PDiOS</h3>
-            <p class="work-card__desc">腹膜透析(PD)患者向けの除水量記録 iPhone ネイティブアプリ。Web 版で蓄積した 430件超の実データをもとに設計し App Store で公開。20年以上のブランクを経てのコーディング復帰後、初めての App Store submission・審査通過作品。SwiftUI / Supabase（Web 版と共有）</p>
-          </div>
-        </article>
+          </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/lovetype.png" alt="恋愛タイプ診断アプリ" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">恋愛タイプ診断</div>
-            <div class="work-card__overlay">
-              <a href="https://lovetype-appnpm-install.onrender.com" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
+          <article class="work-card work-item">
+            <a href="https://kazukiform.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="ライブ予約フォームを見る">
+              <img src="images/kazukiform.png" alt="ライブ予約フォーム" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">ライブ予約フォーム</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web App</span>
+              </div>
+              <h4 class="work-item__title">ライブ予約フォーム</h4>
+              <p class="work-item__desc">
+                アーティスト向けのライブ予約を受け付け・管理できるWebアプリ。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://kazukiform.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__link">アプリを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">Node.js / Express / SQLite</span>
+              </p>
             </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web App</span>
-            <h3 class="work-card__title">恋愛タイプ診断アプリ</h3>
-            <p class="work-card__desc">NAO × Claude AIコラボ第二弾。5問の質問で恋愛タイプを診断するWebアプリ。Node.js / Express / HTML / CSS</p>
-          </div>
-        </article>
+          </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/sobanishi-mura.png" alt="sobanishi-mura" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">sobanishi-mura</div>
-            <div class="work-card__overlay">
-              <a href="https://naodesign2025.github.io/sobanishi-mura" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
+          <article class="work-card work-item">
+            <a href="https://kakeibo-app-l8r6.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="kakeibo-appを見る">
+              <img src="images/kakeibo-app.png" alt="kakeibo-app" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">kakeibo-app</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web App</span>
+              </div>
+              <h4 class="work-item__title">kakeibo-app</h4>
+              <p class="work-item__desc">
+                ログインして日々の収支を記録・管理できる家計簿Webアプリ。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://kakeibo-app-l8r6.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__link">アプリを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">Claude API / JWT認証 / Node.js / Express / Supabase / Render</span>
+              </p>
             </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">Web Site</span>
-            <h3 class="work-card__title">sobanishi-mura</h3>
-            <p class="work-card__desc">蕎麦屋のウェブサイト。HTML / CSS / JavaScript</p>
-          </div>
-        </article>
+          </article>
 
-        <article class="work-card">
-          <div class="work-card__thumb">
-            <img src="images/the-farm.png" alt="The FARM" onerror="this.style.display='none'">
-            <div class="work-card__thumb-placeholder">The FARM</div>
-            <div class="work-card__overlay">
-              <a href="https://the-farm-app.onrender.com" target="_blank" rel="noopener noreferrer" class="work-card__link">View →</a>
+          <article class="work-card work-item">
+            <a href="https://lovetype-appnpm-install.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="恋愛タイプ診断アプリを見る">
+              <img src="images/lovetype.png" alt="恋愛タイプ診断アプリ" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">恋愛タイプ診断</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web App</span>
+              </div>
+              <h4 class="work-item__title">恋愛タイプ診断アプリ</h4>
+              <p class="work-item__desc">
+                5問の質問に答えて恋愛タイプを診断できるWebアプリ。NAO × Claude AIコラボ第二弾。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://lovetype-appnpm-install.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__link">アプリを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">Node.js / Express / HTML / CSS</span>
+              </p>
             </div>
-          </div>
-          <div class="work-card__body">
-            <span class="work-card__tag">ECサイト</span>
-            <h3 class="work-card__title">The FARM</h3>
-            <p class="work-card__desc">農園の野菜・お米を届けるネットマルシェ。ECサイトの商品一覧と、生産者がスマホから商品登録できる管理画面を制作。Node.js / Express / Supabase / Render</p>
-          </div>
-        </article>
+          </article>
 
+          <article class="work-card work-item">
+            <a href="https://naodesign2025.github.io/sobanishi-mura" target="_blank" rel="noopener noreferrer" class="work-item__thumb" aria-label="sobanishi-muraを見る">
+              <img src="images/sobanishi-mura.png" alt="sobanishi-mura" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">sobanishi-mura</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web Site</span>
+              </div>
+              <h4 class="work-item__title">sobanishi-mura</h4>
+              <p class="work-item__desc">
+                蕎麦屋のウェブサイト。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://naodesign2025.github.io/sobanishi-mura" target="_blank" rel="noopener noreferrer" class="work-item__link">サイトを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">HTML / CSS / JavaScript</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card work-item">
+            <a href="https://fanform-1.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__thumb work-item__thumb--fanform" aria-label="fanformを見る">
+              <img src="images/fanform.png" alt="fanform" onerror="this.style.display='none'">
+              <div class="work-card__thumb-placeholder">fanform</div>
+            </a>
+            <div class="work-item__body">
+              <div class="work-item__meta">
+                <span class="work-item__category">Web App</span>
+              </div>
+              <h4 class="work-item__title">fanform</h4>
+              <p class="work-item__desc">
+                名前とメッセージを登録・送信できるWebフォームアプリ。
+              </p>
+              <div class="work-item__actions">
+                <a href="https://fanform-1.onrender.com" target="_blank" rel="noopener noreferrer" class="work-item__link">アプリを見る <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="work-tech">
+                <span class="work-tech__label">使用技術</span>
+                <span class="work-tech__items">React / Node.js / Supabase</span>
+              </p>
+            </div>
+          </article>
+
+        </div>
       </div>
     </div>
   </section>
